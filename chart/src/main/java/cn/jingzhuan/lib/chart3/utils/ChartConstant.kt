@@ -9,9 +9,9 @@ object ChartConstant {
 
     const val COLOR_NONE = Color.TRANSPARENT
 
-    var COLOR_RED = 0xFFFD263F.toInt()
+    var COLOR_RED = 0xFFE8152E.toInt()
 
-    var COLOR_GREEN = 0xFF00AA3B.toInt()
+    var COLOR_GREEN = 0xFF0B9932.toInt()
 
     const val SHAPE_ALIGN_CENTER = 1
 
